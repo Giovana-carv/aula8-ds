@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #00c500;
+    color: black;
+    margin: 0;
+}
+
+.c1 {
+    background: #009100;
+    padding: 15px;
+    text-align: center;
+}
+
+.c1_1 a {
+    margin: 10px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.julho {
+    background-color: blue;
+    color: white;
+    font-family: "Times New Roman", serif;
+}
+
+.outubro {
+    background-color: pink;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.novembro {
+    background-color: blue;
+    color: yellow;
+    font-family: Verdana, sans-serif;
+}
+
+.dezembro {
+    background-color: red;
+    color: white;
+    font-family: Courier New, monospace;
+}   
