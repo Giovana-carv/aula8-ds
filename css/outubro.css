@@ -1,0 +1,20 @@
+body {
+    background-color: #ff3f5f;
+    color: #ffffff;
+    font-family: "Arial", sans-serif;
+}
+
+header {
+    background: #5a1722;
+    padding: 15px;
+    text-align: center;
+    color: #ffffff;
+}
+
+div {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    background: #852232;
+    padding: 10px;
+}
